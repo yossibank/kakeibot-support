@@ -20,7 +20,7 @@
 
 | ページ | ファイル | 中身 |
 | --- | --- | --- |
-| [サポート](https://yossibank.github.io/kakeibot-support/) | `index.html` | よくある質問と、お問い合わせのフォーム |
-| [プライバシーポリシー](https://yossibank.github.io/kakeibot-support/privacy.html) | `privacy.html` | 集める情報と、データの保存先 |
+| [サポート](https://yossibank.github.io/kakeibot-support/) | `index.html` | はじめかた・できること・無料と Pro・よくある質問・お問い合わせ |
+| [プライバシーポリシー](https://yossibank.github.io/kakeibot-support/privacy.html) | `privacy.html` | 集める情報・お問い合わせで送る情報・データの保存先・端末の機能の使い方 |
 | 公開の仕方 | GitHub Pages | `main` のファイルをそのまま公開 |
 | アプリの本体 | 非公開のリポジトリ | |
