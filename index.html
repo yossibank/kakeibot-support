@@ -4,73 +4,349 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>かけいぼっと サポート</title>
+  <meta name="description" content="家計簿アプリ「かけいぼっと」のはじめかた、できること、よくある質問、お問い合わせ。">
+  <meta name="theme-color" content="#141a2e">
   <link rel="icon" href="icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="hero">
-    <img src="icon.png" alt="かけいぼっとのアイコン">
-    <h1>かけいぼっと</h1>
-    <p>見返すのが楽しい家計簿</p>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16.2 7.8-2.1 6.3-6.3 2.1 2.1-6.3z"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-repeat" viewBox="0 0 24 24"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></symbol>
+    <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M8 8h8"/><path d="M8 12h8"/><path d="M8 16h5"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 16v-4"/><path d="M12 16V8"/><path d="M17 16v-7"/></symbol>
+    <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2Z"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.1 14c.2-1 .7-1.7 1.4-2.5A4.7 4.7 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.4 2.5"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="14" rx="2"/><path d="M2 10h20"/><path d="M16 15h2"/></symbol>
+  </svg>
+
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="#top"><img src="icon.png" alt="">かけいぼっと</a>
+      <nav>
+        <a href="#start">はじめかた</a>
+        <a href="#features">できること</a>
+        <a href="#pro">無料と Pro</a>
+        <a href="#faq">よくある質問</a>
+        <a href="#contact">お問い合わせ</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <nav class="shortcuts">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Kakeibot Support</span>
+        <h1>見返すのが<br><em>楽しい</em>家計簿。</h1>
+        <p class="lead">かけいぼっとのはじめかた、できること、困ったときの答えをまとめました。</p>
+        <ul class="badges">
+          <li><svg class="icon"><use href="#i-ban"/></svg>広告なし</li>
+          <li><svg class="icon"><use href="#i-spark"/></svg>Pro は買い切り</li>
+          <li><svg class="icon"><use href="#i-lock"/></svg>データは端末と iCloud だけ</li>
+        </ul>
+        <a class="store" href="https://apps.apple.com/jp/app/id6829072935">
+          <img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/white/ja-jp" alt="App Store からダウンロード">
+        </a>
+      </div>
+      <div class="phones" aria-hidden="true">
+        <img src="docs/images/03-entry.jpg" alt="">
+        <img src="docs/images/01-home.jpg" alt="">
+        <img src="docs/images/09-review.jpg" alt="">
+      </div>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <nav class="quick">
+      <a href="#start">
+        <span class="badge"><svg class="icon"><use href="#i-compass"/></svg></span>
+        <span><strong>はじめかた</strong><small>最初の 3 ステップ</small></span>
+      </a>
       <a href="#faq">
-        <span class="mark">💡</span>
-        <span class="label">よくある質問</span>
-        <span class="note">困ったときはこちら</span>
+        <span class="badge"><svg class="icon"><use href="#i-help"/></svg></span>
+        <span><strong>よくある質問</strong><small>困ったときはこちら</small></span>
       </a>
       <a href="#contact">
-        <span class="mark">✉️</span>
-        <span class="label">お問い合わせ</span>
-        <span class="note">不具合やご要望</span>
+        <span class="badge"><svg class="icon"><use href="#i-mail"/></svg></span>
+        <span><strong>お問い合わせ</strong><small>不具合やご要望</small></span>
       </a>
     </nav>
 
-    <h2 id="faq">よくある質問</h2>
-    <div class="faq">
-      <details>
-        <summary><span class="icon">📱</span>機種変更のとき、データを移せますか</summary>
-        <div class="answer">
-          次のどれかで移せます。
+    <section class="block" id="start">
+      <div class="head">
+        <span class="eyebrow">Getting Started</span>
+        <h2>はじめの 3 ステップ</h2>
+        <p>3 つの設定で、毎日の記録を始められます。</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <span class="num">01</span>
+          <h3>口座を足す</h3>
+          <p>現金・銀行・カードなどを足し、今の残高を入れます。</p>
+          <span class="where">設定 › 口座</span>
+        </li>
+        <li>
+          <span class="num">02</span>
+          <h3>予算を決める</h3>
+          <p>月全体とカテゴリごとの予算を決めると、ホームに「今月あといくら」が出ます。</p>
+          <span class="where">設定 › 予算</span>
+        </li>
+        <li>
+          <span class="num">03</span>
+          <h3>よく使う支出を登録</h3>
+          <p>コーヒーやランチをテンプレートにすると、ホームから 1〜2 タップで記録できます。</p>
+          <span class="where">設定 › テンプレート</span>
+        </li>
+      </ol>
+    </section>
+
+    <section class="block" id="features">
+      <div class="head">
+        <span class="eyebrow">Features</span>
+        <h2>できること</h2>
+        <p>記録はすばやく、見返すのは楽しく。</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <div class="shot"><img src="docs/images/03-entry.jpg" alt="金額と分類を入れて記録する画面" loading="lazy"></div>
+          <figcaption><strong>速い記録</strong><span>テンプレートなら 1〜2 タップ。電卓つきで、声でも入れられます。</span></figcaption>
+        </figure>
+        <figure>
+          <div class="shot"><img src="docs/images/01-home.jpg" alt="ホームで今月あといくら使えるかが分かる画面" loading="lazy"></div>
+          <figcaption><strong>今月あといくら</strong><span>予算の残りと残りの日数を、ホームでひと目で。</span></figcaption>
+        </figure>
+        <figure>
+          <div class="shot"><img src="docs/images/07-receipt.jpg" alt="レシートを撮って記録する画面" loading="lazy"></div>
+          <figcaption><strong>レシートの読み取り</strong><span>撮るだけで、品目と金額を読み取ります。</span></figcaption>
+        </figure>
+        <figure>
+          <div class="shot"><img src="docs/images/09-review.jpg" alt="月の支出を振り返る画面" loading="lazy"></div>
+          <figcaption><strong>振り返り</strong><span>週・月・年の合計と、カテゴリや口座ごとの内訳。</span></figcaption>
+        </figure>
+        <figure>
+          <div class="shot"><img src="docs/images/10-outlook.jpg" alt="固定費と予定から月末の残りを見込む画面" loading="lazy"></div>
+          <figcaption><strong>月末の見込み</strong><span>これからの固定費を入れて、期末の残りを見込みます。</span></figcaption>
+        </figure>
+        <figure>
+          <div class="shot"><img src="docs/images/02-theme.jpg" alt="テーマで見た目を着せ替える画面" loading="lazy"></div>
+          <figcaption><strong>着せ替え</strong><span>テーマ・文字・背景・アイコンを自分好みに。</span></figcaption>
+        </figure>
+      </div>
+      <div class="extras">
+        <div><svg class="icon"><use href="#i-gift"/></svg><span><strong>ごほうび貯金</strong>決めた目標を達成すると、仮想の貯金箱に貯まります</span></div>
+        <div><svg class="icon"><use href="#i-grid"/></svg><span><strong>ウィジェット</strong>ホーム画面とロック画面から確認と記録</span></div>
+        <div><svg class="icon"><use href="#i-repeat"/></svg><span><strong>固定費の自動記録</strong>家賃やサブスクを毎月・毎年自動で</span></div>
+        <div><svg class="icon"><use href="#i-bell"/></svg><span><strong>記録忘れの通知</strong>記録が無い日だけお知らせ</span></div>
+        <div><svg class="icon"><use href="#i-users"/></svg><span><strong>家族との共有</strong>共有した口座を一緒に記録</span></div>
+        <div><svg class="icon"><use href="#i-ban"/></svg><span><strong>広告なし</strong>音の出る広告に邪魔されません</span></div>
+      </div>
+    </section>
+
+    <section class="block" id="pro">
+      <div class="head">
+        <span class="eyebrow">Plans</span>
+        <h2>無料と Pro</h2>
+        <p>毎日の家計簿は無料で。もっと便利にしたい時に Pro を。</p>
+      </div>
+      <div class="plans">
+        <div class="plan">
+          <div class="name">FREE</div>
+          <div class="price">¥0</div>
+          <p class="note">家計簿の基本はすべて無料です。</p>
           <ul>
-            <li>設定の「iCloud 同期」をオンにすると、同じ Apple アカウントの iPhone どうしで記録と設定がそろいます。</li>
-            <li>設定の「バックアップ」から書き出したファイルを、新しい iPhone で読み込めます。</li>
-            <li>iPhone のバックアップから戻した場合も、データは引き継がれます。</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>記録・予算・振り返り・固定費</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>用意したテーマと、明朝・ゴシックの字体</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>バックアップと書き出し</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>レシートの読み取り（3 回まで）</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>カレンダーのウィジェット（小）</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>招待された家族との共有</li>
           </ul>
         </div>
-      </details>
-      <details>
-        <summary><span class="icon">🔔</span>記録忘れの通知が届きません</summary>
-        <div class="answer">iPhone の「設定」→「通知」→「かけいぼっと」で、通知が許可されているかをお確かめください。アプリの設定の「記録忘れの通知」で、時刻を決めておく必要もあります。</div>
-      </details>
-      <details>
-        <summary><span class="icon">🗑️</span>記録をまとめて消したい</summary>
-        <div class="answer">設定の「記録をすべて削除」から消せます。口座・カテゴリ・設定は残ります。消した記録は元に戻せないので、先に「バックアップ」で書き出しておくと安心です。</div>
-      </details>
-      <details>
-        <summary><span class="icon">🔒</span>データはどこに保存されますか</summary>
-        <div class="answer">お使いの iPhone と、iCloud 同期をオンにした場合はご自身の iCloud にだけ保存されます。開発者のサーバーには送られません。くわしくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</div>
-      </details>
-    </div>
-
-    <h2 id="contact">お問い合わせ</h2>
-    <div class="contact">
-      不具合のご報告やご要望は、フォームからお送りください。<br>
-      次を書き添えていただくと、調べるのが早くなります。
-      <div class="hints">
-        <span>iPhone の機種</span>
-        <span>iOS の版</span>
-        <span>起きたときの操作</span>
+        <div class="plan pro">
+          <div class="name">PRO</div>
+          <div class="price">¥600<small>買い切り</small></div>
+          <p class="note">一度の購入でずっと使えます。ファミリー共有の家族も使えます。</p>
+          <ul>
+            <li><svg class="icon"><use href="#i-check"/></svg>無料のすべて</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>レシートの読み取りが回数の制限なし</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>自分の iPhone どうしの同期</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>家族を招待して口座を共有</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>テーマを作る・手書きや教科書など 8 つの字体</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>去年の同じ月との比べ</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>カレンダーのウィジェットの中と大</li>
+          </ul>
+        </div>
       </div>
-      <a class="button" href="https://forms.gle/Qb8CkiDEgFh6pFxe8">フォームを開く →</a>
-    </div>
+    </section>
+
+    <section class="block" id="faq">
+      <div class="head">
+        <span class="eyebrow">FAQ</span>
+        <h2>よくある質問</h2>
+        <p>気になる項目を押すと、答えが開きます。</p>
+      </div>
+      <div class="faq-layout">
+        <nav class="faq-nav">
+          <a href="#faq-entry"><svg class="icon"><use href="#i-pen"/></svg>記録</a>
+          <a href="#faq-budget"><svg class="icon"><use href="#i-chart"/></svg>予算と期間</a>
+          <a href="#faq-data"><svg class="icon"><use href="#i-db"/></svg>データ</a>
+          <a href="#faq-pro"><svg class="icon"><use href="#i-spark"/></svg>Pro と家族</a>
+          <a href="#faq-notice"><svg class="icon"><use href="#i-bell"/></svg>通知とウィジェット</a>
+        </nav>
+        <div>
+          <div class="faq-group" id="faq-entry">
+            <h3><svg class="icon"><use href="#i-pen"/></svg>記録</h3>
+            <div class="faq">
+              <details>
+                <summary><span class="q">Q</span>レシートから記録したい<svg class="icon chev"><use href="#i-chev"/></svg></summary>
+                <div class="answer">記録の入力画面で、レシートのボタンを押して撮ります。品目と金額を読み取って並べるので、確かめてから保存してください。無料では 3 回まで使え、Pro なら回数を気にせず使えます。撮った画像は保存しません。</div>
+              </details>
+              <details>
+                <summary><span class="q">Q</span>声で記録したい<svg class="icon chev"><use href="#i-chev"/></svg></summary>
+                <div class="answer">記録の入力画面で、マイクのボタンを押して話します。「昨日 ランチ 900 円 現金」のように話すと、金額・カテゴリ・口座・日付・メモを読み取って入れます。声は端末の中で聞き取り、保存しません。</div>
+              </details>
+              <details>
+                <summary><span class="q">Q</span>家賃やサブスクを毎月自動で記録したい<svg class="icon chev"><use href="#i-chev"/></svg></summary>
+                <div class="answer"><span class="path"><span>設定</span>›<span>固定費</span></span> で登録すると、毎月・毎年の決まった日に自動で記録します。日が土日・祝日に当たる時は、そのまま・前の平日・次の平日から選べます。</div>
+              </details>
+              <details>
+                <summary><span class="q">Q</span>チャージやカードの引き落としはどう記録しますか<svg class="icon chev"><use href="#i-chev"/></svg></summary>
+                <div class="answer">口座から口座へお金を動かす「振替」で記録します。支出には数えないので、二重に数えずに済みます。手数料もいっしょに記録できます。</div>
+              </details>
+            </div>
+          </div>
+
+          <div class="faq-group" id="faq-budget">
+            <h3><svg class="icon"><use href="#i-chart"/></svg>予算と期間</h3>
+            <div class="faq">
+              <details>
+                <summary><span class="q">Q</span>月の始まりを給料日にしたい<svg class="icon chev"><use href="#i-chev"/></svg></summary>
+                <div class="answer"><span class="path"><span>設定</span>›<span>月の始まり</span></span> で日を選べます。給料日が土日・祝日に当たる月は、前か次の平日にずらすこともできます。週の始まりも選べます。</div>
+              </details>
+              <details>
+                <summary><span class="q">Q</span>「あといくら」はどう出していますか<svg class="icon chev"><use href="#i-chev"/></svg></summary>
+                <div class="answer">今の期間の予算（前の期間からの繰越があれば足した額）から、今の期間に使った額を引いて出します。これからの固定費があれば、払った後の残りも出します。</div>
+              </details>
+            </div>
+          </div>
+
+          <div class="faq-group" id="faq-data">
+            <h3><svg class="icon"><use href="#i-db"/></svg>データ</h3>
+            <div class="faq">
+              <details>
+                <summary><span class="q">Q</span>機種変更のとき、データを移せますか<svg class="icon chev"><use href="#i-chev"/></svg></summary>
+                <div class="answer">
+                  次のどれかで移せます。
+                  <ul>
+                    <li><span class="path"><span>設定</span>›<span>同期と共有</span></span> で同期をオンにすると、同じ Apple アカウントの iPhone どうしで記録と設定がそろいます（Pro）。</li>
+                    <li><span class="path"><span>設定</span>›<span>バックアップ</span></span> の「書き出す」で作ったファイルを、新しい iPhone の「読み込む」で戻せます。</li>
+                    <li>iPhone 本体のバックアップから戻した場合も、データは引き継がれます。</li>
+                  </ul>
+                </div>
+              </details>
+              <details>
+                <summary><span class="q">Q</span>Excel などの表計算で見たい<svg class="icon chev"><use href="#i-chev"/></svg></summary>
+                <div class="answer"><span class="path"><span>設定</span>›<span>バックアップ</span></span> の「表計算用に書き出す」で、表計算のアプリで開けるファイルを作れます。</div>
+              </details>
+              <details>
+                <summary><span class="q">Q</span>記録をまとめて消したい<svg class="icon chev"><use href="#i-chev"/></svg></summary>
+                <div class="answer"><span class="path"><span>設定</span>›<span>記録をすべて削除</span></span> から消せます。口座・カテゴリ・設定と、共有中の口座の記録は残ります。消した記録は元に戻せないので、先にバックアップで書き出しておくと安心です。</div>
+              </details>
+              <details>
+                <summary><span class="q">Q</span>データはどこに保存されますか<svg class="icon chev"><use href="#i-chev"/></svg></summary>
+                <div class="answer">お使いの iPhone と、同期や共有をオンにした場合はご自身の iCloud にだけ保存されます。家計簿のデータが開発者のサーバーに送られることはありません。くわしくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</div>
+              </details>
+            </div>
+          </div>
+
+          <div class="faq-group" id="faq-pro">
+            <h3><svg class="icon"><use href="#i-spark"/></svg>Pro と家族</h3>
+            <div class="faq">
+              <details>
+                <summary><span class="q">Q</span>機種変更や再インストールのあと、Pro を戻したい<svg class="icon chev"><use href="#i-chev"/></svg></summary>
+                <div class="answer"><span class="path"><span>設定</span>›<span>Pro</span></span> を開き、「購入を復元」を押してください。購入した時と同じ Apple アカウントでサインインしている必要があります。買い切りなので、もう一度お支払いいただくことはありません。</div>
+              </details>
+              <details>
+                <summary><span class="q">Q</span>家族と一緒に家計簿をつけたい<svg class="icon chev"><use href="#i-chev"/></svg></summary>
+                <div class="answer"><span class="path"><span>設定</span>›<span>同期と共有</span></span> で口座を共有し、家族を招待します。それぞれが自分の家計簿をつけながら、共有した口座の記録を一緒につけられます。招待された人は Pro が無くても使えます。また、Pro は Apple のファミリー共有の家族も使えます。</div>
+              </details>
+            </div>
+          </div>
+
+          <div class="faq-group" id="faq-notice">
+            <h3><svg class="icon"><use href="#i-bell"/></svg>通知とウィジェット</h3>
+            <div class="faq">
+              <details>
+                <summary><span class="q">Q</span>記録忘れの通知が届きません<svg class="icon chev"><use href="#i-chev"/></svg></summary>
+                <div class="answer">iPhone の「設定」→「通知」→「かけいぼっと」で、通知が許可されているかをお確かめください。アプリの <span class="path"><span>設定</span>›<span>記録忘れの通知</span></span> で、時刻を決めておく必要もあります。その時刻までに記録か「支出なし」の印がある日は、通知しません。</div>
+              </details>
+              <details>
+                <summary><span class="q">Q</span>ウィジェットを置きたい<svg class="icon chev"><use href="#i-chev"/></svg></summary>
+                <div class="answer"><span class="path"><span>設定</span>›<span>ウィジェットの置き方</span></span> で、置ける種類と大きさ、置き方を見られます。ホーム画面には「あといくら」「すぐ記録」「カレンダー」を、ロック画面とコントロールセンターには「記録する」を置けます。</div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
+  <section class="contact-band" id="contact">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Contact</span>
+        <h2>お問い合わせ</h2>
+        <p>アプリの中から送ると、機種や iOS の版が自動で添えられ、調べるのが早くなります。</p>
+      </div>
+      <div class="routes">
+        <div class="route">
+          <span class="badge"><svg class="icon"><use href="#i-help"/></svg></span>
+          <h3>ご質問・不具合</h3>
+          <p>使い方の質問や、うまく動かない時に。</p>
+          <span class="path"><span>設定</span>›<span>このアプリについて</span>›<span>ご質問・不具合</span></span>
+        </div>
+        <div class="route">
+          <span class="badge"><svg class="icon"><use href="#i-bulb"/></svg></span>
+          <h3>ご意見・機能要望</h3>
+          <p>あったらうれしい機能を教えてください。</p>
+          <span class="path"><span>設定</span>›<span>このアプリについて</span>›<span>ご意見・機能要望</span></span>
+        </div>
+      </div>
+      <div class="fallback">
+        <p><strong>アプリが開けない時は</strong>、フォームからお送りください。<br>iPhone の機種・iOS とアプリの版・起きたときの操作を添えていただくと助かります。</p>
+        <a class="button" href="https://forms.gle/Qb8CkiDEgFh6pFxe8">フォームを開く<svg class="icon"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+
   <footer>
-    <a href="privacy.html">プライバシーポリシー</a>
-    <p>© 2026 かけいぼっと</p>
+    <div class="wrap">
+      <a class="brand" href="#top"><img src="icon.png" alt="">かけいぼっと</a>
+      <nav>
+        <a href="privacy.html">プライバシーポリシー</a>
+        <a href="https://apps.apple.com/jp/app/id6829072935">App Store</a>
+      </nav>
+      <p>© 2026 かけいぼっと</p>
+    </div>
   </footer>
 </body>
 </html>
